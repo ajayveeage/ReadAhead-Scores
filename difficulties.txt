@@ -1,0 +1,9 @@
+# Define score initial difficulties: 1-5, or 0 for Unknown.
+# Scores not listed here start as Unknown difficulty
+
+classics/MozartPianoSonata.musicxml=4
+classics/clementi-sonatina-op36no1-1st.musicxml=4
+classics/Ode_to_joy.musicxml=3
+classics/Claire_de_lune_simple.musicxml=2
+
+practice/easy_in_c.musicxml=1
