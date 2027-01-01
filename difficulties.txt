@@ -6,4 +6,10 @@ classics/clementi-sonatina-op36no1-1st.musicxml=4
 classics/Ode_to_joy.musicxml=3
 classics/Claire_de_lune_simple.musicxml=2
 
-practice/easy_in_c.musicxml=1
+practice/OldMacDonald.musicxml=2
+practice/Twinkle_little_star_2.musicxml=2
+practice/HappyBirthday1.musicxml=1
+practice/HappyBirthday2.musicxml=2
+classics/bach_invention_1_BWV_0772.musicxml=0
+classics/bach_prelude_BWV_0846.musicxml=0
+modern/Yesterday.musicxml=0
